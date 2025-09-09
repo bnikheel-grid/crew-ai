@@ -2,6 +2,8 @@
 
 A simple CrewAI project that integrates with AWS Bedrock agents for cloud deployment.
 
+**Repository**: [https://github.com/bnikheel-grid/crew-ai](https://github.com/bnikheel-grid/crew-ai)
+
 ## Project Structure
 
 ```
